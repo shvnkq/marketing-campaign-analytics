@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Local data artifacts
+data/raw/*.csv
+data/processed/*.csv
+data/marts/*.csv
+data/marts/*.db
+data/reports/*.json
+data/reports/*.md
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/marts/.gitkeep
+!data/reports/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/

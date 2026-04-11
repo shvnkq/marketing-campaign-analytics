@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketing-campaign-analytics"
+version = "0.1.0"
+description = "End-to-end student project for marketing analytics and A/B testing"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas==2.2.3",
+    "numpy==2.1.2",
+    "scipy==1.14.1",
+    "streamlit==1.40.2",
+    "plotly==5.24.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
